@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0c0f" />
+  <title>Akari Hub</title>
+  <style>
+    :root {
+      --bg: #0b0c0f;
+      --panel: #12141a;
+      --panel-2: #171a22;
+      --line: rgba(255, 255, 255, 0.085);
+      --line-strong: rgba(255, 255, 255, 0.16);
+      --text: #f4f1ea;
+      --muted: #8e919d;
+      --accent: #ff6a45;
+      --accent-soft: rgba(255, 106, 69, 0.14);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(960px 480px at 85% -10%, rgba(255, 106, 69, 0.12), transparent 60%),
+        radial-gradient(820px 420px at -10% 10%, rgba(75, 110, 190, 0.1), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .shell {
+      width: min(460px, 100%);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 28px 64px -24px rgba(0, 0, 0, 0.85);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ff9270;
+    }
+    .eyebrow i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(255, 106, 69, 0.8);
+    }
+    h1 {
+      margin: 8px 0 6px;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    p.lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    a.tile {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--panel-2);
+      border: 1px solid var(--line);
+      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    a.tile:hover {
+      transform: translateY(-1px);
+      border-color: var(--line-strong);
+      background: #1c202a;
+    }
+    a.tile.primary {
+      background: linear-gradient(135deg, rgba(255, 106, 69, 0.18), rgba(255, 106, 69, 0.05));
+      border-color: rgba(255, 106, 69, 0.42);
+    }
+    a.tile.primary:hover {
+      border-color: rgba(255, 106, 69, 0.72);
+    }
+    .tile-main strong {
+      display: block;
+      font-size: 15.5px;
+      font-weight: 650;
+    }
+    .tile-main span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .arrow {
+      flex: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 17px;
+      color: var(--text);
+    }
+    a.tile.primary .arrow {
+      background: var(--accent);
+      color: #1b0b05;
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #636774;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <div class="eyebrow"><i aria-hidden="true"></i> akari.indevs.in</div>
+    <h1>Akari Workspace</h1>
+    <p class="lead">Cổng truy cập nhanh hệ thống Mực.</p>
+    <div class="links">
+      <a class="tile primary" href="https://dash.akari.indevs.in">
+        <div class="tile-main">
+          <strong>Mực Vault Dashboard</strong>
+          <span>Bảng điều khiển cloud &amp; giám sát tiến độ · Google Authenticator</span>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="tile" href="https://read.akari.nx.kg">
+        <div class="tile-main">
+          <strong>Mực — Đọc truyện tranh</strong>
+          <span>read.akari.nx.kg</span>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+    <footer>
+      <span>akari.indevs.in</span>
+      <span>Private control gateway</span>
+    </footer>
+  </main>
+</body>
+</html>
